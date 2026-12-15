@@ -54,7 +54,7 @@ unemployment-analysis/
 
 **Option B: Locally**
 ```bash
-git clone https://github.com/<NikhilKashyap09>/unemployment-analysis.git
+git clone https://github.com/NikhilKashyap09/unemployment-analysis.git
 cd unemployment-analysis
 pip install -r requirements.txt
 jupyter notebook unemployment_analysis.ipynb
@@ -87,4 +87,4 @@ Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter
 
 ## Author
 
-Your Name · [GitHub](https://github.com/<NikhilKashyap09>)
+Your Name · [GitHub](https://github.com/NikhilKashyap09)

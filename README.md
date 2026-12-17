@@ -87,4 +87,4 @@ Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter
 
 ## Author
 
-Your Name · [GitHub](https://github.com/NikhilKashyap09)
+[GitHub](https://github.com/NikhilKashyap09)
